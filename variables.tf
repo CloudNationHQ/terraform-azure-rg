@@ -5,7 +5,7 @@ variable "groups" {
     location           = optional(string)
     managed_by         = optional(string)
     tags               = optional(map(string))
-    use_existing_group = optional(bool)
+    use_existing_group = optional(bool, true)
     management_lock = optional(object({
       name  = optional(string)
       level = string
